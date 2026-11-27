@@ -149,11 +149,11 @@
         <default>
             <shard>
                 <replica>
-                    <host>clickhouse1.alldataint.com</host>
+                    <host>clickhouse1.example.local</host>
                     <port>9000</port>
                 </replica>
                 <replica>
-                    <host>clickhouse2.alldataint.com</host>
+                    <host>clickhouse2.example.local</host>
                     <port>9000</port>
                 </replica>
             </shard>
@@ -161,15 +161,15 @@
     </remote_servers>
     <zookeeper>
         <node>
-            <host>clickhouse1.alldataint.com</host>
+            <host>clickhouse1.example.local</host>
             <port>2181</port>
         </node>
         <node>
-            <host>clickhouse2.alldataint.com</host>
+            <host>clickhouse2.example.local</host>
             <port>2181</port>
         </node>
         <node>
-            <host>clickhouse3.alldataint.com</host>
+            <host>clickhouse3.example.local</host>
             <port>2181</port>
         </node>
     </zookeeper>
